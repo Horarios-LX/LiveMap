@@ -116,7 +116,7 @@ function startWebSocket() {
                     }
                     
                 }
-                updateOtherCars(res.data.filter(z => z.selected !== true).map(z => {...z,line_id: z.trip_id.split("]")[2].split("_")[0] })
+                updateOtherCars(res.data.filter(z => z.selected !== true).map(z => {...z,line_id: z.trip_id.split("]")[2].split("_")[0] }))
                 break;
         }
         // A circular na <span class="line long">1622</span>.
